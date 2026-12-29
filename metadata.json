@@ -1,0 +1,6 @@
+{
+  "name": "AI Project Documentation Assistant",
+  "description": "AI-powered project documentation studio for students, developers, and researchers to draft, refine, audit, and export structured technical and academic reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,295 @@
+[
+  {
+    "id": "sample-ai-pr-003",
+    "title": "AI Project Documentation Assistant",
+    "templateId": "internship-project-report",
+    "templateName": "Internship Project Report",
+    "status": "in_progress",
+    "projectInput": {
+      "title": "AI Project Documentation Assistant",
+      "domain": "Project & Research Assistance / Generative AI & NLP",
+      "overview": "A web-based documentation studio that takes structured project details and uses Google Gemini together with NLP text analysis to generate, refine, evaluate, and export complete academic and technical project reports.",
+      "problemStatement": "Students, interns, and developers spend significant time formatting and drafting repetitive report sections manually, often resulting in inconsistent terminology, missing chapters, uneven writing quality, and poorly formatted final submissions.",
+      "existingSystem": "Most users rely on manual word processors (Microsoft Word, Google Docs) or static LaTeX/Word templates. While templates outline headings, they do not adapt content to the project context, verify missing technical details, detect duplicated text, or assist with rewriting.",
+      "proposedSystem": "An integrated AI-powered documentation workspace combining structured project intake forms, template-driven section generation using Google Gemini, individual section regeneration, seven NLP rewriting modes, an automated heuristic quality checker, and multi-format export (PDF, DOCX, Markdown, TXT).",
+      "objectives": "1. Automate structured project report drafting from concise user-supplied details.\n2. Support 26 standard academic and engineering sections with template selection.\n3. Enable independent editing, regeneration, and AI rewriting of single sections.\n4. Evaluate documentation completeness, readability, repetition, and technical consistency.\n5. Export clean, print-ready PDF, DOCX, Markdown, and TXT files.",
+      "technologiesUsed": "Google Gemini API, Natural Language Processing (NLP), RESTful Web APIs, Markdown Rendering, PDF Generation, DOCX Generation, JSON File Storage",
+      "programmingLanguages": "Python, TypeScript, JavaScript, HTML5, CSS3",
+      "datasetInfo": "No external model training dataset is required; the system processes user-entered project metadata, section drafts, and JSON template definitions directly at runtime.",
+      "algorithmsUsed": "Prompt-grounded Large Language Model text generation (Gemini), Flesch Reading Ease formula, n-gram repetition detection, sentence normalization and duplicate checking, keyword-to-body technical consistency matching.",
+      "modules": "1. Dashboard & Analytics Module\n2. Project Information Intake Module\n3. Template Management Module\n4. AI Section Generator Module\n5. Document Editor & AI Content Refiner\n6. Automated Table of Contents & Diagram Suggestion Module\n7. NLP Documentation Quality Checker\n8. Multi-Format Export Engine (PDF, DOCX, MD, TXT)",
+      "expectedResults": "Users can move from a structured project brief to an edited, quality-checked, properly formatted report across all required sections in a fraction of the time needed for manual drafting, while retaining full human control to verify facts and add genuine experimental outcomes.",
+      "targetAudience": "University students, internship trainees (such as Data Alcott Systems interns), software developers, and academic researchers preparing project reports.",
+      "additionalInfo": "Task ID: AI-PR-003. Internship: Free Online AI & Data Science Internship at Data Alcott Systems. The application emphasizes honest academic writing and explicitly flags missing factual details rather than fabricating benchmarks or citations.",
+      "authorName": "Sharmitha S",
+      "authorCode": "DAS017657",
+      "organization": "Data Alcott Systems",
+      "taskId": "AI-PR-003",
+      "internshipName": "Free Online AI & Data Science Internship"
+    },
+    "sections": [
+      {
+        "id": "01-title-page",
+        "order": 1,
+        "title": "Title Page",
+        "content": "# AI Project Documentation Assistant\n\n**Domain:** Project & Research Assistance / Generative AI & NLP\n**Document Type:** Internship Project Report\n**Task ID:** AI-PR-003\n**Internship:** Free Online AI & Data Science Internship\n**Organization:** Data Alcott Systems\n**Submitted By:** Sharmitha S (DAS017657)\n**Date:** December 29, 2026",
+        "status": "edited",
+        "wordCount": 45,
+        "updatedAt": "2026-12-29T07:57:11.461Z"
+      },
+      {
+        "id": "02-abstract",
+        "order": 2,
+        "title": "Abstract",
+        "content": "The AI Project Documentation Assistant is a web-based documentation workbench created to help students, developers, and researchers transform concise project briefs into well-structured academic and technical reports. Rather than drafting every chapter manually in static word processors, users provide structured inputs covering the problem statement, existing and proposed systems, objectives, technologies, algorithms, and modules. The platform uses the Google Gemini API together with Natural Language Processing (NLP) heuristics to generate section-specific drafts, rewrite individual passages across seven editing modes, evaluate completeness and readability, and export formatted PDF, DOCX, Markdown, and TXT documents. This starter document illustrates the report structure; use the AI Generator tab to generate or refine remaining sections with live Gemini output.",
+        "status": "edited",
+        "wordCount": 117,
+        "updatedAt": "2026-12-29T07:57:11.461Z"
+      },
+      {
+        "id": "03-table-of-contents",
+        "order": 3,
+        "title": "Table of Contents",
+        "content": "The Table of Contents is generated automatically during live preview and export based on all active document sections and headings.",
+        "status": "edited",
+        "wordCount": 20,
+        "updatedAt": "2026-12-29T07:57:11.461Z"
+      },
+      {
+        "id": "04-introduction",
+        "order": 4,
+        "title": "Introduction",
+        "content": "Clear technical documentation is an essential deliverable for academic projects, corporate internships, and software engineering initiatives. However, preparing a complete report often consumes substantial effort because teams must organize findings across many standard sections while maintaining consistent terminology and formal writing style.\n\nThis project addresses that gap by combining guided project intake with generative AI drafting and automated NLP quality analysis. Every generated section remains editable by the author, ensuring factual accuracy and human oversight before submission.",
+        "status": "edited",
+        "wordCount": 77,
+        "updatedAt": "2026-12-29T07:57:11.461Z"
+      },
+      {
+        "id": "05-project-overview",
+        "order": 5,
+        "title": "Project Overview",
+        "content": "A web-based documentation studio that takes structured project details and uses Google Gemini together with NLP text analysis to generate, refine, evaluate, and export complete academic and technical project reports.",
+        "status": "edited",
+        "wordCount": 31,
+        "updatedAt": "2026-12-29T07:57:11.461Z"
+      },
+      {
+        "id": "06-problem-statement",
+        "order": 6,
+        "title": "Problem Statement",
+        "content": "Students, interns, and developers spend significant time formatting and drafting repetitive report sections manually, often resulting in inconsistent terminology, missing chapters, uneven writing quality, and poorly formatted final submissions.",
+        "status": "edited",
+        "wordCount": 29,
+        "updatedAt": "2026-12-29T07:57:11.461Z"
+      },
+      {
+        "id": "07-existing-system",
+        "order": 7,
+        "title": "Existing System",
+        "content": "Most users rely on manual word processors (Microsoft Word, Google Docs) or static LaTeX/Word templates. While templates outline headings, they do not adapt content to the project context, verify missing technical details, detect duplicated text, or assist with rewriting.",
+        "status": "edited",
+        "wordCount": 39,
+        "updatedAt": "2026-12-29T07:57:11.461Z"
+      },
+      {
+        "id": "08-proposed-system",
+        "order": 8,
+        "title": "Proposed System",
+        "content": "An integrated AI-powered documentation workspace combining structured project intake forms, template-driven section generation using Google Gemini, individual section regeneration, seven NLP rewriting modes, an automated heuristic quality checker, and multi-format export (PDF, DOCX, Markdown, TXT).",
+        "status": "edited",
+        "wordCount": 39,
+        "updatedAt": "2026-12-29T07:57:11.461Z"
+      },
+      {
+        "id": "09-objectives",
+        "order": 9,
+        "title": "Objectives",
+        "content": "- Automate structured project report drafting from concise user-supplied details.\n- Support 26 standard academic and engineering sections with template selection.\n- Enable independent editing, regeneration, and AI rewriting of single sections.\n- Evaluate documentation completeness, readability, repetition, and technical consistency.\n- Export clean, print-ready PDF, DOCX, Markdown, and TXT files.",
+        "status": "edited",
+        "wordCount": 48,
+        "updatedAt": "2026-12-29T07:57:11.461Z"
+      },
+      {
+        "id": "10-literature-review",
+        "order": 10,
+        "title": "Literature Review",
+        "content": "",
+        "status": "pending",
+        "wordCount": 0,
+        "updatedAt": "2026-12-29T07:57:11.461Z"
+      },
+      {
+        "id": "11-system-requirements",
+        "order": 11,
+        "title": "System Requirements",
+        "content": "",
+        "status": "pending",
+        "wordCount": 0,
+        "updatedAt": "2026-12-29T07:57:11.461Z"
+      },
+      {
+        "id": "12-hardware-requirements",
+        "order": 12,
+        "title": "Hardware Requirements",
+        "content": "",
+        "status": "pending",
+        "wordCount": 0,
+        "updatedAt": "2026-12-29T07:57:11.461Z"
+      },
+      {
+        "id": "13-software-requirements",
+        "order": 13,
+        "title": "Software Requirements",
+        "content": "",
+        "status": "pending",
+        "wordCount": 0,
+        "updatedAt": "2026-12-29T07:57:11.461Z"
+      },
+      {
+        "id": "14-system-architecture",
+        "order": 14,
+        "title": "System Architecture",
+        "content": "",
+        "status": "pending",
+        "wordCount": 0,
+        "updatedAt": "2026-12-29T07:57:11.461Z"
+      },
+      {
+        "id": "15-methodology",
+        "order": 15,
+        "title": "Methodology",
+        "content": "",
+        "status": "pending",
+        "wordCount": 0,
+        "updatedAt": "2026-12-29T07:57:11.461Z"
+      },
+      {
+        "id": "16-module-description",
+        "order": 16,
+        "title": "Module Description",
+        "content": "",
+        "status": "pending",
+        "wordCount": 0,
+        "updatedAt": "2026-12-29T07:57:11.461Z"
+      },
+      {
+        "id": "17-implementation-details",
+        "order": 17,
+        "title": "Implementation Details",
+        "content": "",
+        "status": "pending",
+        "wordCount": 0,
+        "updatedAt": "2026-12-29T07:57:11.461Z"
+      },
+      {
+        "id": "18-technologies-used",
+        "order": 18,
+        "title": "Technologies Used",
+        "content": "",
+        "status": "pending",
+        "wordCount": 0,
+        "updatedAt": "2026-12-29T07:57:11.461Z"
+      },
+      {
+        "id": "19-algorithm-description",
+        "order": 19,
+        "title": "Algorithm Description",
+        "content": "",
+        "status": "pending",
+        "wordCount": 0,
+        "updatedAt": "2026-12-29T07:57:11.461Z"
+      },
+      {
+        "id": "20-testing-and-validation",
+        "order": 20,
+        "title": "Testing and Validation",
+        "content": "",
+        "status": "pending",
+        "wordCount": 0,
+        "updatedAt": "2026-12-29T07:57:11.461Z"
+      },
+      {
+        "id": "21-results-and-discussion",
+        "order": 21,
+        "title": "Results and Discussion",
+        "content": "",
+        "status": "pending",
+        "wordCount": 0,
+        "updatedAt": "2026-12-29T07:57:11.461Z"
+      },
+      {
+        "id": "22-advantages",
+        "order": 22,
+        "title": "Advantages",
+        "content": "",
+        "status": "pending",
+        "wordCount": 0,
+        "updatedAt": "2026-12-29T07:57:11.461Z"
+      },
+      {
+        "id": "23-limitations",
+        "order": 23,
+        "title": "Limitations",
+        "content": "",
+        "status": "pending",
+        "wordCount": 0,
+        "updatedAt": "2026-12-29T07:57:11.461Z"
+      },
+      {
+        "id": "24-future-enhancements",
+        "order": 24,
+        "title": "Future Enhancements",
+        "content": "",
+        "status": "pending",
+        "wordCount": 0,
+        "updatedAt": "2026-12-29T07:57:11.461Z"
+      },
+      {
+        "id": "25-conclusion",
+        "order": 25,
+        "title": "Conclusion",
+        "content": "",
+        "status": "pending",
+        "wordCount": 0,
+        "updatedAt": "2026-12-29T07:57:11.461Z"
+      },
+      {
+        "id": "26-references",
+        "order": 26,
+        "title": "References",
+        "content": "",
+        "status": "pending",
+        "wordCount": 0,
+        "updatedAt": "2026-12-29T07:57:11.461Z"
+      }
+    ],
+    "references": [
+      "Google AI for Developers. Gemini API Documentation. Add verified publication URL and access date before final submission.",
+      "Kincaid, J. P., Fishburne, R. P., Rogers, R. L., & Chissom, B. S. (1975). Derivation of new readability formulas (Automated Readability Index, Fog Count and Flesch Reading Ease Formula)."
+    ],
+    "diagramSuggestions": [
+      {
+        "id": "diag-arch",
+        "title": "High-Level System Architecture",
+        "type": "Architecture Diagram",
+        "sectionTitle": "System Architecture",
+        "description": "Shows flow between the React workspace, Express API layer, Gemini engine, NLP quality checker, JSON storage, and document exporters.",
+        "mermaidSnippet": "flowchart LR\n  UI[React Documentation Studio] --> API[Express REST API]\n  API --> AI[Gemini Generation Engine]\n  API --> NLP[NLP Quality Checker]\n  API --> EXP[PDF / DOCX / MD / TXT Exporters]\n  API --> STORE[(JSON File Storage)]"
+      },
+      {
+        "id": "diag-workflow",
+        "title": "End-to-End Report Generation Workflow",
+        "type": "Flowchart",
+        "sectionTitle": "Methodology",
+        "description": "Depicts how a user progresses from entering project details through template selection, AI section generation, editing, quality audit, and export.",
+        "mermaidSnippet": "flowchart TD\n  A[Enter Project Details] --> B[Select Template]\n  B --> C[Generate Sections with Gemini]\n  C --> D[Review & Refine in Editor]\n  D --> E[Run NLP Quality Check]\n  E --> F[Export PDF / DOCX / MD / TXT]"
+      }
+    ],
+    "wordCount": 445,
+    "readingTimeMinutes": 3,
+    "qualityScore": null,
+    "createdAt": "2026-12-29T07:57:11.461Z",
+    "updatedAt": "2026-12-29T07:57:11.461Z",
+    "lastGeneratedAt": null
+  }
+]

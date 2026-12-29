@@ -1,0 +1,16 @@
+{
+  "authorName": "Sharmitha S",
+  "authorCode": "DAS017657",
+  "organization": "Data Alcott Systems",
+  "internshipName": "Free Online AI & Data Science Internship",
+  "taskId": "AI-PR-003",
+  "defaultTemplateId": "internship-project-report",
+  "writingTone": "academic",
+  "defaultExportFormat": "pdf",
+  "includeTitlePage": true,
+  "includeToc": true,
+  "includePageNumbers": true,
+  "paperSize": "A4",
+  "autoSaveEnabled": true,
+  "theme": "light"
+}
